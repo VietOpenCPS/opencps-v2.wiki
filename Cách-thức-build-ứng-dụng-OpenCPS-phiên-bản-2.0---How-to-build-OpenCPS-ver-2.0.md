@@ -15,7 +15,9 @@ $ cd opencps-v2
 $ ./gradlew buildService deploy
 ```
 * Sau khi build các file jar tạo ra sẽ được chuyển vào thư mục `../opencps-v2/bundles/osgi/modules/`* [to see jars file will be created after build at *]
+
 * Triển khai các file này lên server `[path_to_server]/deploy`** [Deploy those jars file to **]
+
 * Dựng môi trường phát triển opencps-v2 tham khảo tại địa chỉ
 `https://dev.liferay.com/develop/tutorials/-/knowledge_base/7-1/introduction-to-liferay-development` *** [For more information please find out more at ***]
 
